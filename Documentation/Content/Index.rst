@@ -16,3 +16,4 @@ Writing and Publishing
     ImagesAndLicensing
     GuidelineForNewsArticles
     HowToGetAnArticlePublishedInTypo3News
+    AiAssistedWriting/Index
