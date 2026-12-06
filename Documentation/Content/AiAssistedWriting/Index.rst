@@ -10,4 +10,6 @@ AI-Assisted Writing
     :titlesonly:
 
     CopyeditArticle
+    EventEntries
     EventReport
+    UnitReport
