@@ -2,9 +2,88 @@
 
 .. _ai-assist-copyedit:
 
-===============================
-Copyedit Article for TYPO3 News
-===============================
+========================================
+AI-Assisted Copyediting of News Articles
+========================================
+
+Articles submitted to TYPO3 News vary in how closely they follow the
+:ref:`Writing Style Guide <writing-style-guide>` and the
+:ref:`Guidelines for News Articles <news-article-guidelines>`. Checking every
+rule by hand takes time, and small issues are easy to miss. This prompt lets an
+AI tool do the first pass. It assesses whether the article is suitable for
+publication, suggests edits with the reasons for them, and returns the edited
+text.
+
+The AI doesn't make the final decision. The Content Group decides whether and
+how an article is published, and the author remains responsible for the
+content. See :ref:`AI-Assisted Writing <news-article-guidelines-ai>` in the
+Guidelines for News Articles.
+
+The prompt works for every type of article, whether a community member
+submitted it or the Content Group wrote it. Authors can also use it to check
+their own article before submitting it.
+
+..  contents:: Table of Contents
+    :local:
+    :depth: 1
+
+.. _ai-assist-copyedit-before:
+
+Before You Prompt
+=================
+
+.. _ai-assist-copyedit-ai-setup:
+
+Set Up Your AI Tool
+-------------------
+
+Choose a model that reasons longer. It's slower, but the assessment and edits
+are better.
+
+Check whether your tool can fetch web pages. The prompt asks it to read the
+Writing Style Guide and the Guidelines for News Articles. When needed, it also
+reads the lists of TYPO3 partners and official bodies. If your tool can't fetch
+pages, save the two guides as PDF, Markdown, or HTML and attach them together
+with the article.
+
+.. _ai-assist-copyedit-prepare:
+
+Prepare the Article
+-------------------
+
+* **Include the title and lead.** The prompt checks both.
+* **Make sure the author is named.** If the article doesn't say who wrote it and
+  which organization they represent, add this at the top. Without it, the AI
+  can't check whether the author has an
+  :ref:`official relationship with TYPO3 <news-article-guidelines-official-relationships>`,
+  which some content requires.
+* **Use a text-based format.** Pasted text, Markdown, or a Word document works
+  best.
+
+.. _ai-assist-copyedit-use:
+
+Use the Prompt
+==============
+
+#. Copy the prompt below into a new conversation in your AI tool.
+#. Paste the article into the Article section, or attach it and delete the
+   Article section.
+#. Send the prompt.
+
+.. _ai-assist-copyedit-review:
+
+Review the Result
+=================
+
+* **Start with the suitability assessment.** Issues marked as hard requirements
+  must be resolved before publication, usually together with the author.
+* **Confirm conditional issues yourself.** If the AI couldn't check the author's
+  relationship with TYPO3, find out before you decide.
+* **Go through the edits one by one.** Accept, adjust, or reject each one. Don't
+  publish the resulting text without reading it in full.
+* **Resolve the [AUTHOR: …] markers** with the author.
+* **Share the quality assessment with the author.** It's written as
+  constructive feedback and helps them write the next article.
 
 .. _ai-assist-copyedit-prompt:
 
