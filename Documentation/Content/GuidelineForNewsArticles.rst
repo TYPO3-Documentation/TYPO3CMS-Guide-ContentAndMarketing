@@ -358,9 +358,36 @@ For governance articles, distinguish carefully between information that was:
 Name people accurately and use their current role when the role is relevant
 to the article. Link names to their profile on my.typo3.org.
 
+.. _news-article-guidelines-official-relationships:
+
+11. Official Relationships With TYPO3
+=====================================
+
+Some content is only permitted if the author, or the organization they write on
+behalf of, has an official relationship with the TYPO3 Association or TYPO3
+Company. For example :ref:`Sensitive <news-article-guidelines-sensitive>` and
+:ref:`Promotional and Commercial <news-article-guidelines-commercial>` content.
+
+The following have an official relationship:
+
+* The `TYPO3 Association Board <https://typo3.org/association/structure/board>`__
+* The `TYPO3 Association Business Control Committee (BCC)
+  <https://typo3.org/association/structure/business-control-committee>`__
+* `TYPO3 Association officers <https://typo3.org/association/structure/officers>`__
+* `TYPO3 Company employees <https://typo3.com/typo3-gmbh/the-team>`__
+* `TYPO3 partners <https://typo3.com/partners>`__
+* Members of a `TYPO3 Association unit <https://typo3.community/contribute/units>`__,
+  especially the coordinator and deputy, when they write on behalf of their
+  unit. For example when reporting on the unit’s work.
+* Strategic partners and collaborators on official projects, on a case-by-case
+  basis.
+
+Being a member of the TYPO3 Association does not authorize you to speak on
+behalf of the TYPO3 Association.
+
 .. _news-article-guidelines-links:
 
-11. Links
+12. Links
 =========
 
 Links should help readers understand the article or take a relevant action.
@@ -380,7 +407,7 @@ services unless an official TYPO3 endorsement exists.
 
 .. _news-article-guidelines-images:
 
-12. Images
+13. Images
 ==========
 
 All articles have at least one accompanying image or illustration. If you're
@@ -407,7 +434,7 @@ before submitting it.
 
 .. _news-article-guidelines-quotes:
 
-13. Quotes
+14. Quotes
 ==========
 
 Use quotation marks only when restating a person's exact words or quoting
@@ -421,7 +448,7 @@ to reproduce it and identify the source where appropriate.
 
 .. _news-article-guidelines-facts:
 
-14. Facts and Sources
+15. Facts and Sources
 =====================
 
 You are responsible for the factual accuracy of submitted content.
@@ -447,7 +474,7 @@ allows readers to verify it.
 
 .. _news-article-guidelines-commercial:
 
-15. Promotional and Commercial Content
+16. Promotional and Commercial Content
 ======================================
 
 Articles should focus on information that is useful to readers.
@@ -489,7 +516,7 @@ directions on what commercial content can be linked from articles.
 
 .. _news-article-guidelines-sensitive:
 
-16. Sensitive Content
+17. Sensitive Content
 =====================
 
 All contributors must follow the
@@ -511,7 +538,7 @@ official TYPO3 representatives. These topics include:
 
 .. _news-article-guidelines-ai:
 
-17. AI-Assisted Writing
+18. AI-Assisted Writing
 =======================
 
 AI tools may be used to help develop, translate, edit, or proofread an
