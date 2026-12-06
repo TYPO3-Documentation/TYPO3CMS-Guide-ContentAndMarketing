@@ -81,7 +81,6 @@ TYPO3 User Group Events
 ..  code-block:: markdown
 
     Event page URL: {{URL}}
-    Speaker profiles (optional): {{Name and my.typo3.org profile URL for each speaker}}
 
     Act as a TYPO3 content editor creating event entries for the events
     section at news.typo3.com/events. Create a concise English-language entry
@@ -225,7 +224,6 @@ TYPO3 Camps
 ..  code-block:: markdown
 
     Event page URL: {{URL}}
-    Speaker profiles (optional): {{Name and my.typo3.org profile URL for each speaker}}
 
     Act as a TYPO3 content editor creating event entries for the events
     section at news.typo3.com/events. Create a concise English-language entry
@@ -326,10 +324,7 @@ TYPO3 Camps
        sessions, session proposals, workshops, discussion topics, agenda
        items, social events, and speakers. If the program is decided on site
        in a barcamp format, say so, and mention any session proposals or
-       announced topics instead of presenting them as a fixed program. Name
-       each speaker and, if the event page states it, their role or company.
-       Link a speaker's name to their my.typo3.org profile only if I've
-       provided the URL. Don't search for or invent profile links. Include
+       announced topics instead of presenting them as a fixed program. Include
        practical information stated on the event page, such as tickets and
        registration, cost, what the ticket includes, accommodation, travel,
        a call for sessions, or whether newcomers are welcome, but not dates
@@ -461,34 +456,32 @@ Meet TYPO3 Events
 
     # Structure
 
-    Write four or five short paragraphs without headings, about 220 words
-    in total.
+    Write four or five short paragraphs without headings, 20–80 words per
+    paragraph, about 220 words in total.
 
-    1. **First paragraph, about 50–80 words.** Start with the full name of
-       the event and link it to the event's official website. Briefly
-       describe the event's purpose and target audience. If the event isn't
-       held in English, say which language it's held in, for example "this
-       French-language event."
-    2. **Second paragraph, about 30–50 words.** Start with the organizer's
-       name and link it to the organizer's homepage. Briefly describe the
-       organizer, its mission, and any connection to TYPO3 or related
-       topics. If the organizer's official name isn't in English, give a
-       short English description followed by the original name, for example
-       "The event is organized by the association of communications
-       officers at universities in Germany, Bundesverband
+    1. **First paragraph.** Start with the full name of the event and link it to
+       the event's official website. Briefly describe the event's purpose and
+       target audience. If the event isn't held in English, say which language
+       it's held in, for example "this French-language event."
+    2. **Second paragraph.** Start with the organizer's name and link it to the
+       organizer's homepage. Briefly describe the organizer, its mission, and
+       any connection to TYPO3 or related topics. If the organizer's official
+       name isn't in English, give a short English description followed by the
+       original name, for example "The event is organized by the association of
+       communications officers at universities in Germany, Bundesverband
        Hochschulkommunikation."
-    3. **Third paragraph, about 30–60 words.** Explain briefly why the event
-       is relevant for TYPO3. Mention collaboration, networking, visibility,
-       knowledge exchange, or strategic relevance only if it's factually
-       applicable. Base this only on the event website and information I
-       provide. If neither explains the relevance, ask me.
-    4. **Fourth paragraph, about 20–40 words.** Name each TYPO3 participant
-       with their role, for example "member of the TYPO3 Association Board,"
-       and link each name to their my.typo3.org profile. State whether TYPO3
-       is a sponsor or official partner, if applicable.
-    5. **Fifth paragraph, up to about 30 words, only if relevant.** Practical
-       information stated on the event website, such as registration, cost,
-       or online participation, but not dates or times.
+    3. **Third paragraph.** Explain briefly why the event is relevant for TYPO3.
+       Mention collaboration, networking, visibility, knowledge exchange, or
+       strategic relevance only if it's factually applicable. Base this only on
+       the event website and information I provide. If neither explains the
+       relevance, ask me.
+    4. **Fourth paragraph.** Name each TYPO3 participant with their role, for
+       example "member of the TYPO3 Association Board," and link each name to
+       their my.typo3.org profile. State whether TYPO3 is a sponsor or official
+       partner, if applicable.
+    5. **Fifth paragraph, only if relevant.** Practical information stated on
+       the event website, such as registration, cost, or online participation,
+       but not dates or times.
 
     # Metadata
 
