@@ -8,12 +8,12 @@ Creating an AI-Assisted Event Report
 
 TYPO3 people go to events but rarely find the hours to write them up. The whole
 community benefits when one or just a few members attend an event. The
-`TYPO3 News and Events Hub <https://news.typo3.com>`__ is the right place for
-these stories, but writing is the bottleneck for event reports.
+`TYPO3 News <https://news.typo3.com>`__ is the right place for these stories,
+but writing is the bottleneck for event reports.
 
 This process uses AI with a human-in-the-loop to streamline the writing step.
 The process is centered around the event attendee telling about the event
-experience to someone who weren’t there. It could be a colleague or a member of
+experience to someone who wasn't there. It could be a colleague or a member of
 the Content Group, and it is a real conversation, not an interview. The
 conversation is transcribed and an AI drafts a first-person report from the
 transcript, optionally helped by additional notes, photos, and social media
@@ -46,8 +46,8 @@ Steps at a Glance
 =================
 
 #. **Spot the opportunity.** During or shortly after an event, add a card to the
-   `Trello board <https://trello.com/b/QrnBfQyK/typo3-content-this-is-a-public-board>`
-   in Content in progress. Anyone can add a card, but it's usually done by the
+   `Trello board <https://trello.com/b/QrnBfQyK/typo3-content-this-is-a-public-board>`__
+   in *Content in progress*. Anyone can add a card, but it's usually done by the
    Content Group. Adding cards close to the event keeps the pipeline free of
    events months ahead of any action.
 #. **Contact the attendee.** Use the standard invitation below, which states up
@@ -55,14 +55,17 @@ Steps at a Glance
 #. **Set up a working document.** Create a Google Doc, link it on the Trello
    card, and collect the event URL, social media posts, and photo details.
 #. **Have the conversation.** Plan for 15–30 minutes. Record and transcribe it.
+   See :ref:`Record and Transcribe <ai-assist-event-report-transcribe>`.
 #. **Run the prompt.** Give the AI tool the transcript and any other materials.
 #. **Review the draft.** Resolve the TBDs and work through the gaps list.
 #. **Send it to the attendee.** They check the draft for accuracy and approve
    anything said about them or others.
-#. **Hand over for editorial review.** Move the card to *Needs review or*
-   *proofreading*.
+#. **Hand over for editorial review.** Move the card to *Needs review or
+   proofreading*.
 #. **Publish.** The Content Group takes the card through the remaining stages of
    the publishing pipeline.
+#. **Delete the recording.** Once the article is published, delete the
+   recording and the transcript.
 
 .. _ai-assist-event-report-before:
 
@@ -79,7 +82,8 @@ Make recording clear from the first contact. A short, standard message works wel
     Hi [name], I saw you were at [event]. We'd love to share your experience on
     TYPO3 News. Would you have 15–30 minutes for a relaxed conversation about
     it? We record the call so we can draft the article from the transcript, and
-    you review everything before it's published, under your name. You can see
+    you review everything before it's published, under your name. We delete the
+    recording and transcript once the article is published. You can see
     :ref:`the process we follow <ai-assist-event-report>` for turning an event
     into a news article.
 
@@ -90,37 +94,60 @@ Gather What Already Exists
 
 In the working document, collect:
 
-* **The event URL**, plus any program or session plan pages
+* **The event URL**, plus any program or session plan pages.
 * **The attendee's social media posts** about the event, and posts from official
   TYPO3 accounts.
-* **Any photos**, along with the attendee's permission to publish them and the license and credit details (see Images and Licensing)
-* **Slides or session descriptions**, if the attendee spoke
+* **Any photos**, along with the attendee's permission to publish them and the
+  license and credit details. See
+  :ref:`Images and Licensing <image-licensing>`.
+* **Slides or session descriptions**, if the attendee spoke.
 
 .. _ai-assist-event-report-conversation:
 
 Having the Conversation
 =======================
 
-Keep it relaxed. Start by explaining what you're doing and what happens next, then ask for consent to record before you press the button.
+Keep it relaxed. Start by explaining what you're doing and what happens next,
+then ask for consent to record before you press the button.
 
-You don't need to cover everything. The event website and social posts can carry the factual sections. The conversation only has to supply the personal ones.
+You don't need to cover everything. The event website and social posts can
+carry the factual sections. The conversation only has to supply the personal
+ones.
+
+.. _ai-assist-event-report-transcribe:
+
+Record and Transcribe
+---------------------
+
+Many video call tools can record a call and create a transcript
+automatically. You can also record the call and use a separate transcription
+tool afterward. If you don't have one available, the Content Group can help
+with transcription.
+
+Once the article is published, delete the recording and the transcript.
 
 .. _ai-assist-event-report-questions:
 
 Tailor the Questions
 --------------------
 
-Treat the list below as a starting point. Before each conversation, adapt it to the event and the person: drop questions that don't fit, and add ones prompted by their social posts or role.
+Treat the list below as a starting point. Before each conversation, adapt it
+to the event and the person: drop questions that don't fit, and add ones
+prompted by their social posts or role.
 
 * Was this your first time, or do you go every time?
 * Why did you attend? How did you feel going in?
 * What were your expectations, and were they met?
 * What were the high points? Any low points, surprises, or challenges?
-* Did you speak? What about, and how did it go? Ask for the session description and slides.
-* For sprints: What was the goal and was it achieved? If someone reads this next week, what can they do with the work right now?
+* Did you speak? What about, and how did it go? Ask for the session
+  description and slides.
+* For sprints: What was the goal and was it achieved? If someone reads this
+  next week, what can they do with the work right now?
 * What was the social side like: food, evening events, the city?
-* What can TYPO3 learn from this, whether for the product, community, project, or governance? This is often the most important question.
-* Would you recommend it? What should readers do next: attend next time, or find an event near them?
+* What can TYPO3 learn from this, whether for the product, community,
+  project, or governance? This is often the most important question.
+* Would you recommend it? What should readers do next: attend next time, or
+  find an event near them?
 
 .. _ai-assist-event-report-wrap-up:
 
@@ -130,8 +157,8 @@ Before You Wrap Up
 * **Confirm the names**, and spelling of any names mentioned. The AI can also
   help find names in the event program.
 * **Ask about photos**, if you haven't already.
-* **Let them know the next steps** — you will draft the article and send it to them
-  for review. They are allowed to change ANYTHING.
+* **Let them know the next steps** — you will draft the article and send it to
+  them for review. They are allowed to change *anything*.
 
 .. _ai-assist-event-report-pre-prompt:
 
@@ -143,15 +170,15 @@ Before You Prompt
 Get Your Materials Ready
 ------------------------
 
+#. **Download the transcript** as a text file.
 #. **Check the transcript** for any garbled names and technical terms.
-#. **Download the transcript** as a text file
 #. **Attach the transcript** to the same message as the prompt.
-#. **Open the working Google Doc** that contains your notes, the social content
-   and event details and URL.
+#. **Open the working Google Doc** that contains your notes, the social content,
+   and the event details and URL.
 
 .. _ai-assist-event-report-ai-setup:
 
-Set Up Your AI tool
+Set Up Your AI Tool
 -------------------
 
 Choose a model that reasons longer. It's slower, but the writing is better.
@@ -171,7 +198,7 @@ prompt.
 
 .. _ai-assist-event-report-example-articles-typo3:
 
-Published examples of TYPO3-hosted event reports
+Published Examples of TYPO3-Hosted Event Reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * `What the First TYPO3 North American Summit Looked Like Through American Eyes <https://news.typo3.com/article/the-first-typo3-north-american-summit>`__
@@ -181,7 +208,7 @@ Published examples of TYPO3-hosted event reports
 
 .. _ai-assist-event-report-example-articles-sprint:
 
-Published examples of TYPO3 sprint reports
+Published Examples of TYPO3 Sprint Reports
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * `Getting TYPO3 v14 Over the Finish Line: Our Week at the Rosenheim Code Sprint <https://news.typo3.com/article/getting-typo3-v14-over-the-finish-line-our-week-at-the-rosenheim-code-sprint>`__
@@ -191,7 +218,7 @@ Published examples of TYPO3 sprint reports
 
 .. _ai-assist-event-report-example-articles-external:
 
-Published examples of external events that TYPO3 attended
+Published Examples of External Events That TYPO3 Attended
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 * `TYPO3 Prominence at e-Governance Conference in Estonia <https://news.typo3.com/article/typo3-prominence-at-e-governance-conference-in-estonia-2025>`__
@@ -204,11 +231,12 @@ Published examples of external events that TYPO3 attended
 
 .. _ai-assist-event-report-example-fill-in:
 
-Fill In and Use The Prompt
+Fill In and Use the Prompt
 --------------------------
 
-#. Replace the text in curly braces at the beginning of the prompt. If you are
-short on time and your notes are good, this section can be omitted.
+#. Replace the text in curly braces at the beginning of the prompt. The event
+   details and the author are required. If you are short on time, you can
+   leave out the example articles.
 #. Paste the prompt into your AI tool.
 #. Attach the transcript and any other supporting material.
 
@@ -217,12 +245,14 @@ short on time and your notes are good, this section can be omitted.
 The Prompt
 ==========
 
+..  code-block:: markdown
+
     Event name: {{Official name}}
     Event URL: {{https://...}}
     Event type: {{External event / TYPO3 event}}
     Author (byline): {{Full name, plus any roles relevant to the event}}
 
-    Example articles for tone:
+    Example articles for tone (optional):
     - {{link}}
     - {{link}}
 
@@ -259,12 +289,12 @@ The Prompt
 
     Also fetch the Event URL page itself, and any program or session-plan page
     it links to. Use these only to verify or supplement factual details the
-    interview doesn't nail down precisely — the official name of the organizing
+    conversation doesn't nail down precisely — the official name of the organizing
     group, correct spelling of names the attendee wasn't sure of, exact dates,
     and names/links for sessions or people the attendee mentioned but didn't
     fully identify. Never use these pages to add opinions, quotes, anecdotes, or
     claims about what the event meant to someone — that only ever comes from the
-    interview. Every fact added this way must be flagged in the gaps list as
+    conversation. Every fact added this way must be flagged in the gaps list as
     "verified from [page]" so it's easy to double-check. If the official pages
     don't confirm something, don't guess.
 
@@ -356,10 +386,10 @@ The Prompt
       including when the gap is a specific detail (like a future event's exact
       month) that would be easy to guess plausibly. A confident-sounding guess
       is still an invention.
-    * If the interviewee says something is off the record, personal, or asks for
+    * If the attendee says something is off the record, personal, or asks for
       it not to be included ("don't put that in the report," "just a personal
       remark"), leave it out entirely, even though it's part of the transcript.
-    * Match the interviewee's own certainty. If they hedge ("I think," "I
+    * Match the attendee's own certainty. If they hedge ("I think," "I
       believe," "I've heard," "if memory serves") don't convert that into a
       flat, confident statement. Either carry the hedge into the prose or flag
       the underlying fact as unconfirmed in the gaps list rather than stating it
@@ -370,7 +400,7 @@ The Prompt
       distinctive sign-off — keep it rather than replacing it with a generic
       thank-you.
     * Do not add marketing language the attendee didn't use.
-    * Comply strictly with the TYPO3 Writing Styleguide and Guidelines for News
+    * Comply strictly with the Writing Style Guide and Guidelines for News
       Articles linked above.
     * If sources conflict (e.g., transcript vs. social post give different
       numbers or dates), don't silently pick one — flag the conflict in the gaps
@@ -411,7 +441,7 @@ The Prompt
       the material provided or to a verified official page? Nothing filled in
       from general knowledge or plausible guesswork. Nothing stated more
       confidently than the attendee stated it.
-    * **Off-the-record check.** Did anything the interviewee asked to keep out
+    * **Off-the-record check.** Did anything the attendee asked to keep out
       actually make it into the draft?
     * **Repetition.** Does any fact or topic (a number, an org's funding, a
       theme) show up in more than one section? Cut it from every section but the
@@ -429,8 +459,8 @@ The Prompt
       personal note it earned rather than a recap.
     * **Length.** Within the 700–950 word target. Shorter if there is too little
       material available.
-    * **Styleguide compliance.** Complies strictly with the TYPO3 Writing
-      Styleguide and Guidelines for News Articles linked above.
+    * **Style guide compliance.** Complies strictly with the Writing Style
+      Guide and Guidelines for News Articles linked above.
 
     # Output
 
