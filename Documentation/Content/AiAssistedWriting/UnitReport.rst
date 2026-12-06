@@ -124,18 +124,18 @@ The Prompt
 
 ..  code-block:: markdown
 
-    * Report type: {{For example, report from a meeting, activity report for a
+    Report type: {{For example, report from a meeting, activity report for a
       period, or update on an initiative or working group}}
-    * Unit or body: {{Name of the unit, panel, initiative, or working group}}
-    * Period or meeting date: {{Date, or start date–end date}}
-    * Author (byline): {{Full name and role}}
-    * Previous report: {{Link, or "none"}}
-    * Example articles for tone:
+    Unit or body: {{Name of the unit, panel, initiative, or working group}}
+    Period or meeting date: {{Date, or start date–end date}}
+    Author (byline): {{Full name and role}}
+    Previous report: {{Link, or "none"}}
+    Example articles for tone:
 
       * https://news.typo3.com/article/unit-cooperation-panel-first-meeting-focuses-on-roadmap-and-collaboration
       * {{link}}
 
-    * Source material:
+    Source material:
 
       * Meeting protocols or transcripts: {{attach}}
       * Other material, such as commit lists, issue lists, announcements, or
