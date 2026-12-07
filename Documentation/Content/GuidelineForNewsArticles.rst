@@ -52,8 +52,8 @@ of these statements (if applicable):
 * The article is not advertising or promoting commercial services.
 * Sensitive and confidential information has been handled appropriately.
 * The article follows the `TYPO3 Code of Conduct <https://typo3.org/coc>`__.
-* The article follows the :ref:`Writing Style Guide <writing-style-guide>`,
-  including US English spelling.
+* The article uses US English spelling and strictly follows the
+  :ref:`Writing Style Guide <writing-style-guide>`.
 * AI-generated or AI-assisted content has been checked for accuracy.
 
 .. _news-article-guidelines-what-is-news:
@@ -184,6 +184,9 @@ TYPO3 News content should be:
    Articles should inform readers rather than primarily promote a product,
    service, company, event, or person.
 
+**Strictly in keeping with the Style Guide**
+   Strictly follow the :ref:`Writing Style Guide <writing-style-guide>`.
+
 .. _news-article-guidelines-article-types:
 
 6. Types of Articles
@@ -238,8 +241,7 @@ A typical news article works well with the following structure:
 
 **Lead**
    Summarizes the most important information and gives the reader a reason
-   to continue. Capped at 2–3 short sentences, it is also displayed in news
-   lists.
+   to continue. It is displayed in news lists, together with the headline.
 
 **Context**
    Usually 1–3 paragraphs before the first section heading. Contains information
@@ -270,8 +272,13 @@ A typical news article works well with the following structure:
 8. Headlines and Leads
 ======================
 
-A headline should tell readers what the article is about without requiring
-additional context.
+.. _news-article-guidelines-headline:
+
+Headline
+--------
+
+The headline (aka title) tells readers what the article is about without
+requiring additional context.
 
 Prefer specific headlines over vague or promotional ones.
 
@@ -281,17 +288,22 @@ Prefer specific headlines over vague or promotional ones.
 **Avoid**
    Important News You Don't Want to Miss
 
-A lead should communicate the central news quickly. It should normally
-answer the most important questions of what happened, who is involved, and
-why it matters.
+.. _news-article-guidelines-lead:
 
-Do not repeat the headline word for word in the lead.
+Lead
+----
+
+The lead should communicate the central news quickly and be capped at 2–3 short
+sentences (30–45 words). It should normally answer the most important questions
+of what happened, who is involved, and why it matters.
+
+Do not repeat the headline word for word. Avoid unnecessarily repeating the
+byline (author’s name), as it will already be visible close to the lead.
+
+The lead cannot contain links.
 
 Avoid beginning with generic statements such as "We are excited to
 announce..." unless the wording is genuinely relevant to the story.
-
-Follow the :ref:`Writing Style Guide <writing-style-guide>` for title
-capitalization and other language rules.
 
 .. _news-article-guidelines-tone:
 
