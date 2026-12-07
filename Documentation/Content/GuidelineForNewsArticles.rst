@@ -184,7 +184,7 @@ TYPO3 News content should be:
    Articles should inform readers rather than primarily promote a product,
    service, company, event, or person.
 
-**Strictly in keeping with the Styleguide**
+**Strictly in keeping with the Style Guide**
    Strictly follow the :ref:`Writing Style Guide <writing-style-guide>`.
 
 .. _news-article-guidelines-article-types:
@@ -277,7 +277,7 @@ A typical news article works well with the following structure:
 Headline
 --------
 
-The headline (aka. title) tells readers what the article is about without
+The headline (aka title) tells readers what the article is about without
 requiring additional context.
 
 Prefer specific headlines over vague or promotional ones.
