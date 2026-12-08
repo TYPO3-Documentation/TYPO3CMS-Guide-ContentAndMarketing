@@ -147,9 +147,9 @@ The Prompt
       as a restructured or rewritten section, describe them first, and
       still include them in their place in the numbered list. Combine
       repeated small fixes, such as US spelling, into one entry.
-    * **Resulting text.** The full article in Markdown with all edits
-      applied, including the title and lead. Keep any [AUTHOR: question]
-      markers.
+    * **Resulting text.** The full article with all edits applied (deletes as
+      strikethrough in red and additions in green), including the title and
+      lead. Keep any [AUTHOR: question] markers (color them yellow).
 
     # Article
 
