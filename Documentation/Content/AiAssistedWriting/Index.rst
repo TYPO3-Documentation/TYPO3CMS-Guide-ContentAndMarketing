@@ -15,6 +15,7 @@ copy into your AI tool.
     :titlesonly:
 
     CopyeditArticle
+    CopyeditWebsiteContent
     EventEntries
     EventReport
     UnitReport
