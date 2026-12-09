@@ -21,7 +21,10 @@ Guidelines for News Articles.
 
 The prompt works for every type of article, whether a community member
 submitted it or the Content Group wrote it. Authors can also use it to check
-their own article before submitting it.
+their own article before submitting it. For content on typo3.com, typo3.org,
+and typo3.community, use :ref:`ai-assist-copyedit-website`. For brochures,
+flyers, slide decks, reports, proposals, letters, and other documents, use
+:ref:`ai-assist-copyedit-document`.
 
 ..  contents:: Table of Contents
     :local:
