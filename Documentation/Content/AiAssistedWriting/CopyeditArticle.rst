@@ -79,8 +79,9 @@ Review the Result
   must be resolved before publication, usually together with the author.
 * **Confirm conditional issues yourself.** If the AI couldn't check the author's
   relationship with TYPO3, find out before you decide.
-* **Go through the edits one by one.** Accept, adjust, or reject each one. Don't
-  publish the resulting text without reading it in full.
+* **Go through the edits one by one.** Accept, adjust, or reject each one. In
+  the resulting text, deletions are shown in red strikethrough and additions
+  in green. Don't publish the resulting text without reading it in full.
 * **Resolve the [AUTHOR: …] markers** with the author.
 * **Share the quality assessment with the author.** It's written as
   constructive feedback and helps them write the next article.
@@ -147,9 +148,9 @@ The Prompt
       as a restructured or rewritten section, describe them first, and
       still include them in their place in the numbered list. Combine
       repeated small fixes, such as US spelling, into one entry.
-    * **Resulting text.** The full article in Markdown with all edits
-      applied, including the title and lead. Keep any [AUTHOR: question]
-      markers.
+    * **Resulting text.** The full article with all edits applied (deletes as
+      strikethrough in red and additions in green), including the title and
+      lead. Keep any [AUTHOR: question] markers (color them yellow).
 
     # Article
 
