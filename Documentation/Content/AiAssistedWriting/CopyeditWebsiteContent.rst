@@ -14,7 +14,9 @@ with the reasons for them, and returns the edited text. It also checks the
 content against the :ref:`Writing Style Guide <writing-style-guide>`.
 
 The prompt is for content on typo3.com, typo3.org, and typo3.community. For
-articles on TYPO3 News, use :ref:`ai-assist-copyedit` instead.
+articles on TYPO3 News, use :ref:`ai-assist-copyedit` instead. For brochures,
+flyers, slide decks, reports, proposals, letters, and other documents, use
+:ref:`ai-assist-copyedit-document`.
 
 The AI doesn't make the final decision. The editors responsible for the
 website decide what is published, and they remain responsible for the
