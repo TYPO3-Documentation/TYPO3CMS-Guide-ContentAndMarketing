@@ -119,7 +119,8 @@ Dates
 
 We prefer the international date style: day, month, and year. We always write the month name. Dates written as numbers only will cause confusion for our international audience. Years are always written in four digits.
 
-Month names are normally written in full, but can be abbreviated if you lack space, as rendered by the PHP function date('M.'): Jan., Feb., Mar., Apr., May., Jun., Jul., Aug., Sep., Oct., Nov., and Dec.
+Write the full names of the months. If there is not sufficient space, use the short form. For the short form, write the first three letters and a period: Jan., Feb., Mar., Apr., Jun., Jul., Aug., Sep., Oct., Nov., Dec.
+For May, always write "May". Do not write a period after it.
 
 .. _dates-examples:
 
