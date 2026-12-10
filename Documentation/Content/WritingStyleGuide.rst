@@ -119,7 +119,7 @@ Dates
 
 We prefer the international date style: day, month, and year. We always write the month name. Dates written as numbers only will cause confusion for our international audience. Years are always written in four digits.
 
-Write the full names of the months. If there is not sufficient space, use the short form. For the short form, write the first three letters and a period: Jan., Feb., Mar., Apr., Jun., Jul., Aug., Sep., Oct., Nov., Dec.
+Write the full names of the months. If there is not sufficient space, use the short form. For the short form, write the first three letters and a period: Jan., Feb., Mar., Apr., Jun., Jul., Aug., Sep., Oct., Nov., and Dec.
 For May, always write "May". Do not write a period after it.
 
 .. _dates-examples:
