@@ -159,7 +159,7 @@ The Prompt
       restructured or rewritten section, describe them first, and still
       include them in their place in the numbered list. Combine repeated
       small fixes, such as US spelling, into one entry.
-    * **Resulting text.** The full text with all edits applied (deletes as
+    * **Resulting text.** The full text with all edits applied (deletions as
       strikethrough in red and additions in green). Keep any
       [CHECK: question] markers (color them yellow).
 
