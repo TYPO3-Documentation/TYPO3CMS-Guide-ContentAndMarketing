@@ -160,7 +160,7 @@ The Prompt
     * **Page title and meta description.** Suggest a page title and a meta
       description of about 150–160 characters, if the content doesn't have
       them or they can be improved.
-    * **Resulting text.** The full content with all edits applied (deletes
+    * **Resulting text.** The full content with all edits applied (deletions
       as strikethrough in red and additions in green). Keep any
       [CHECK: question] markers (color them yellow).
 
