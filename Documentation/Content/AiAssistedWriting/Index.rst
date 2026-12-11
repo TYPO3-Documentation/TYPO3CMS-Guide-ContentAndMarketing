@@ -16,6 +16,7 @@ copy into your AI tool.
 
     CopyeditArticle
     CopyeditDocument
+    CopyeditWebsiteContent
     EventEntries
     EventReport
     UnitReport
