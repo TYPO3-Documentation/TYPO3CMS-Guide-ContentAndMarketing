@@ -148,7 +148,7 @@ The Prompt
       as a restructured or rewritten section, describe them first, and
       still include them in their place in the numbered list. Combine
       repeated small fixes, such as US spelling, into one entry.
-    * **Resulting text.** The full article with all edits applied (deletes as
+    * **Resulting text.** The full article with all edits applied (deletions as
       strikethrough in red and additions in green), including the title and
       lead. Keep any [AUTHOR: question] markers (color them yellow).
 
