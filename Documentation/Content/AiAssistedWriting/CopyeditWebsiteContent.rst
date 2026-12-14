@@ -74,8 +74,8 @@ Use the Prompt
 Review the Result
 =================
 
-* **Start with the fit assessment.** Required issues must be resolved before
-  publication. Recommended issues are about the content's fit with the
+* **Start with the suitability assessment.** Required issues must be resolved
+  before publication. Recommended issues are about the content's fit with the
   website's purpose, audience, and placement.
 * **Consider moving content.** If the AI suggests that some content belongs
   on another website, discuss it with the editors of that website. Time-bound
@@ -134,13 +134,21 @@ The Prompt
       in the content. If something is missing or needs checking, mark it in
       the text as [CHECK: question] and mention it in the assessment.
     * For every issue and edit, refer to the rule or section it's based on.
+    * Count a fact as verified only if you opened the page and it loaded
+      and shows the fact. Search result snippets, cached copies, and pages
+      that loaded only partly don't count. If you can't verify something
+      this way, report it as unverified and don't use other sources to fill
+      the gap.
+    * When you report a verification result, name the page you checked,
+      such as "What Content Goes Where (docs.typo3.org)". Say whether the
+      page loaded fully, loaded partly, or failed to load.
 
     # Output
 
     * **Quality assessment.** A short assessment of the content, starting
       with its strengths. Then describe any weaknesses constructively, with
       concrete advice.
-    * **Fit assessment.** An assessment of whether the content fits the
+    * **Suitability assessment.** An assessment of whether the content fits the
       website it's for, split into these sections:
 
       * **Assessment summary.** One to three sentences stating whether the

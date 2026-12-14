@@ -123,6 +123,14 @@ The Prompt
       in the article. If something is missing or needs checking, mark it in
       the text as [AUTHOR: question] and mention it in the assessment.
     * For every issue and edit, refer to the rule or section it is based on.
+    * Count a fact as verified only if you opened the page and it loaded
+      and shows the fact. Search result snippets, cached copies, and pages
+      that loaded only partly don't count. If you can't verify something
+      this way, report it as unverified and don't use other sources to fill
+      the gap.
+    * When you report a verification result, name the page you checked,
+      such as "TYPO3 partner list (typo3.com/partners)". Say whether the
+      page loaded fully, loaded partly, or failed to load.
 
     # Output
 
