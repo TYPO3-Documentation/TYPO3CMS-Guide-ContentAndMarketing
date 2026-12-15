@@ -137,6 +137,14 @@ The Prompt
     * If the text is attached as a laid-out file, such as a PDF or a slide
       deck, refer to the page, slide, or section for each issue and edit.
     * For every issue and edit, refer to the rule or section it's based on.
+    * Count a fact as verified only if you opened the page and it loaded
+      and shows the fact. Search result snippets, cached copies, and pages
+      that loaded only partly don't count. If you can't verify something
+      this way, report it as unverified and don't use other sources to fill
+      the gap.
+    * When you report a verification result, name the page you checked,
+      such as "Writing Style Guide (docs.typo3.org)". Say whether the
+      page loaded fully, loaded partly, or failed to load.
 
     # Output
 
