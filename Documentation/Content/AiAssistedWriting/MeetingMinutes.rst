@@ -114,7 +114,7 @@ Without search, the AI skips the check for items that are already public.
 
 .. _ai-assist-meeting-minutes-fill-in:
 
-Fill In and Use the Prompt
+Fill In and Run the Prompt
 --------------------------
 
 #. Replace the text in curly braces at the beginning of the prompt. If there
