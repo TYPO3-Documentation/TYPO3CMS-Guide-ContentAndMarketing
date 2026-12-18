@@ -19,4 +19,5 @@ copy into your AI tool.
     CopyeditWebsiteContent
     EventEntries
     EventReport
+    MeetingMinutes
     UnitReport
